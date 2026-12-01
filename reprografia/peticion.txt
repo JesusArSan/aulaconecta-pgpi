@@ -1,0 +1,3 @@
+PETICION DE REPROGRAFIA
+- el tutor pide copias desde el panel
+- se asigna a un alumno para que las recoja
