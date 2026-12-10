@@ -1,3 +1,5 @@
 PETICION DE REPROGRAFIA
 - el tutor pide copias desde el panel
 - se asigna a un alumno para que las recoja
+- la peticion guarda numero de copias, fecha y tutor
+- solo el tutor del aula puede ver y cambiar sus peticiones
