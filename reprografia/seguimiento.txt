@@ -4,3 +4,4 @@ SEGUIMIENTO DE LA REPROGRAFIA (TRES PASOS)
 3. Entregada
 Cada paso se muestra con un pictograma y un color distinto.
 El alumno marca la entrega con un solo toque.
+Cuando las copias estan listas para recoger, el tutor recibe un aviso en el movil.
