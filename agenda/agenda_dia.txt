@@ -1,2 +1,3 @@
 Agenda del dia de AulaConecta: muestra las tareas del dia al alumno.
 - La tarea en curso se resalta con un borde grueso y su pictograma en grande.
+- Al tocar una tarea se lee en voz alta su titulo.
