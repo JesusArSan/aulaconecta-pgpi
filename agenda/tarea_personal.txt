@@ -1,1 +1,2 @@
 Tareas personales del alumno: cada alumno tiene su lista de tareas del dia.
+- estado: pendiente, en curso o hecha
